@@ -9,3 +9,4 @@
 | YouTube 去广告 | devchristian1337 原版汉化 | https://raw.githubusercontent.com/canmy777/Loonipx/main/YouTube-zh.lpx |
 | BiliIntlClean | 国际版哔哩净化，iab0x00 QX snippet 转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/BiliIntlClean-loon.lpx |
 | 高德地图 | LOWERTOP/XiangwanGuan Surge 模块转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/Amap-loon.lpx |
+| 安心记加班 | chxm1023 脚本转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/AnxinJiaban-loon.lpx |
