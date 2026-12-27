@@ -10,3 +10,4 @@
 | BiliIntlClean | 国际版哔哩净化，iab0x00 QX snippet 转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/BiliIntlClean-loon.lpx |
 | 高德地图 | LOWERTOP/XiangwanGuan Surge 模块转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/Amap-loon.lpx |
 | 安心记加班 | chxm1023 脚本转换 | https://raw.githubusercontent.com/canmy777/Loonipx/main/AnxinJiaban-loon.lpx |
+| 百度网盘 | chxm1023 会员解锁 + ddgksf2013 墨鱼净化合并 | https://raw.githubusercontent.com/canmy777/Loonipx/main/BaiduPan-loon.lpx |
